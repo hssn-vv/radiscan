@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#1565c0"
+backgroundColor = "#eef2f6"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1b2a3a"
+
+[server]
+address = "localhost"  # this computer only; there is no login
+
+[browser]
+gatherUsageStats = false

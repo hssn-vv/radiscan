@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local datasets
+/archive/
+/dataset/
+/chest_xray/
+
+# Generated model and result artifacts
+/models/*
+/results/*
+*.joblib
+*.pkl
+
+# Local/editor files
+.env
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Keep the model the app needs
+!models/lung_model.pkl
+!models/lung_model.json

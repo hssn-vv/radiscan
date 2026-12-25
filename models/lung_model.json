@@ -1,0 +1,48 @@
+{
+  "variant": "crop",
+  "threshold": 0.5,
+  "training_samples": 800,
+  "cv_roc_auc": {
+    "crop": 0.96328125,
+    "fade": 0.96346875
+  },
+  "leakage_auc": {
+    "mask_outline_only": 0.89278125,
+    "box_and_found_only": 0.8098281249999999
+  },
+  "not_found_of_400": {
+    "normal": 0,
+    "pneumonia": 0
+  },
+  "hog_settings": {
+    "schema_version": 1,
+    "image_size": [
+      128,
+      128
+    ],
+    "image_mode": "L",
+    "resize": "Pillow BILINEAR",
+    "pixel_dtype": "float32",
+    "pixel_range": [
+      0,
+      1
+    ],
+    "hog": {
+      "orientations": 9,
+      "pixels_per_cell": [
+        8,
+        8
+      ],
+      "cells_per_block": [
+        2,
+        2
+      ],
+      "block_norm": "L2-Hys"
+    },
+    "feature_dtype": "float32",
+    "feature_length": 8100,
+    "pillow_version": "12.3.0",
+    "numpy_version": "2.4.6",
+    "scikit_image_version": "0.26.0"
+  }
+}
